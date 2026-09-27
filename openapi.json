@@ -47,7 +47,7 @@
                 "tags": [
                     "pet"
                 ],
-                "summary": "uploads an image",
+                "summary": "1uploads an image",
                 "description": "",
                 "operationId": "uploadFile",
                 "consumes": [
